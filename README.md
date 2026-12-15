@@ -1,1 +1,1 @@
-# pythin_study
+# python-study
